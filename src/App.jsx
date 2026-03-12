@@ -6,17 +6,13 @@ const SONG_SUGGESTIONS = [
   "Africa", "Mr. Brightside", "Wonderwall", "Dancing Queen"
 ];
 
-const ADMIN_PASSWORD = "admin1234";
+const ADMIN_PASSWORD = "admin@soundy";
 
 export default function KaraokePortal() {
   const [view, setView] = useState("portal");
   const [name, setName] = useState("");
   const [song, setSong] = useState("");
-  const [queue, setQueue] = useState([
-    { name: "Jamie Lee", song: "Bohemian Rhapsody", id: 1, status: "waiting" },
-    { name: "Marcus T.", song: "Don't Stop Believin'", id: 2, status: "waiting" },
-    { name: "Priya K.", song: "Dancing Queen", id: 3, status: "waiting" },
-  ]);
+  const [queue, setQueue] = useState([]);
   const [submitted, setSubmitted] = useState(false);
   const [sparkles, setSparkles] = useState([]);
   const [currentSuggestion, setCurrentSuggestion] = useState(0);
